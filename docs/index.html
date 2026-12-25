@@ -1,49 +1,120 @@
 <!DOCTYPE html>
-
 <html lang="ru">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Учебное портфолио — Белякова Карина</title>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Моё учебное портфолио</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff7fa;
+    color: #59434f;
+}
+header {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #f8dce8, #fff0f5);
+}
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+header p {
+    font-size: 17px;
+}
+main {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+h2 {
+    color: #b46c8b;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px #eacbd8;
+}
+.card h3 {
+    color: #b46c8b;
+}
+a {
+    color: #b46c8b;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+.about {
+    text-align: center;
+    padding: 35px 15px;
+}
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #f8dce8;
+    margin-top: 40px;
+}
+</style>
 </head>
-
 <body>
+<header>
+    <h1>♡ Моё учебное портфолио ♡</h1>
+    <p>Белякова Карина | Группа FM1426</p>
+    <p>Мои учебные работы и достижения</p>
+</header>
+<main>
+<section class="about">
+    <h2>Обо мне</h2>
+    <p>
+        Добро пожаловать в моё учебное портфолио!
+        Здесь собраны лабораторные работы,
+        учебные проекты и сертификаты.
+    </p>
+</section>
+<section>
+    <h2>Мои учебные работы</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>♡ Информатика</h3>
+            <p>Лабораторные работы по информатике
+            и выполненные учебные задания.</p>
+            <a href="../informatics/labs/">Перейти к работам →</a>
+        </div>
+        <div class="card">
+            <h3>♡ Программирование</h3>
+            <p>Практические задания и лабораторные
+            работы по программированию на Python.</p>
+            <a href="../programming/">Перейти к работам →</a>
+        </div>
+        <div class="card">
+            <h3>♡ Сертификаты</h3>
+            <p>Мои сертификаты и дополнительные
+            образовательные достижения.</p>
+            <a href="../certificates/cert1.jpg">Сертификат 1</a>
 
-    <h1>Учебное портфолио</h1>
+            <a href="../certificates/cert2.jpg">Сертификат 2</a>
+        </div>
+    </div>
+</section>
+</main>
+<footer>
+    Белякова Карина · FM1426
+    <p>Учебное портфолио ♡</p>
+</footer>
+</body>
+</html>
 
-    <h2>Белякова Карина</h2>
 
-    <h3>Информатика</h3>
-
-    <ul>
-
-        <li>Лабораторная работа №1</li>
-
-        <li>Лабораторная работа №2</li>
-
-        <li>Лабораторная работа №3</li>
-
-        <li>Лабораторная работа №4</li>
-
-    </ul>
-
-    <h3>Программирование</h3>
-
-    <ul>
-
-        <li>Лабораторная работа №1</li>
-
-        <li>Лабораторная работа №2</li>
-
-        <li>Лабораторная работа №3</li>
-
-        <li>Лабораторная работа №4</li>
-
-    </ul>
-
-    <h3>Сертифика
